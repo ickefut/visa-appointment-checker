@@ -89,5 +89,3 @@ Herhangi bir öneri veya katkı için lütfen GitHub Issues üzerinden iletişim
 Feel free to open an issue or contribute with a pull request!
 
 ---
-
-İstersen bu `README.md` dosyasını oluşturup `.env` ve diğer özel dosyaları `.gitignore` içinde gizledikten sonra GitHub’a yükleyebilirim. Devam etmek istersen adım adım yardımcı olurum.
